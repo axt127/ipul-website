@@ -1,0 +1,198 @@
+/*
+COLOR PALLETES
+
+Downriver
+#103361
+or rgb(303, 0303)
+
+Black Squeeze
+#edf6f8
+
+Whitee
+
+Lochmara
+#0470be
+
+Glacier
+#78a4c3 
+*/
+
+
+ /* Global Selectors
+ ----------------------------------- */
+ /* 
+  https://www.paulirish.com/2012/box-sizing-border-box-ftw/
+*/
+html {
+    box-sizing: border-box;
+  }
+  *, *:before, *:after {
+    box-sizing: inherit;
+  }
+.text-align{
+    text-align: center;
+}
+html,body{
+    height: 100%;
+}
+header {
+    background-color: rgba(183, 183, 183, 0.8); /* semi-transparent instead of solid */
+    padding: 30px 0;
+    display: flex;
+    align-items: center;
+    
+    position: sticky;
+    top: 0;
+    z-index: 100; /* add this */
+    -webkit-backdrop-filter: blur(10px); /* prefix FIRST */
+    backdrop-filter: blur(10px);          /* standard LAST */
+
+
+}
+header nav ul li a {
+    font-size: 25px;
+}
+
+.ipul-logo {
+    width: 60px;
+    margin-left: 50px;  
+    margin-right: auto; 
+}
+
+nav {
+    margin-right: 50px;  /* move nav from the right */
+}
+
+body{
+    background-color: rgb(183, 183, 183);
+    margin: 0;
+}
+
+/* Links*/
+a:hover{
+    color:red
+}
+
+.icons {
+    width: 32px;
+}
+.socials li {
+    display: inline-block;
+}
+.home{
+    background-repeat: no-repeat; 
+    background-position: center top;  
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+}
+
+
+
+
+/* BLOG 
+ ----------------------------------- */
+ body.blog {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+/*  This will help not have the containers floated ( images on another conatainer  */
+.project-item {
+    display: flow-root;
+    text-align: center;
+    gap: 60px;
+    flex-direction: column;
+}
+
+.project-item img {
+    width: 300px;
+    flex-shrink: 0;
+    margin-right:20px;
+    float: left;
+}
+.verse-video {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+.body-text{
+    font-size: 30px;
+}
+
+body.blog footer {
+    margin-top: auto;
+}
+
+/* CONTACT 
+ ----------------------------------- */
+
+/* HOMEPAGE ---> (index.html) */
+.align{
+    margin: 0 auto;
+    width: 100%;
+    flex: 1;
+}
+.content-bg {
+    position: relative;
+    overflow: hidden;
+    padding: 275px;
+    font-size: 40px;
+}
+
+.content-bg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(rgba(103, 98, 168, 0.35), rgba(255, 255, 255, 0.35)),
+        url("../images/ipul1440.jpg") center/cover no-repeat;
+    filter: blur(8px);
+    transform: scale(1.05);
+    z-index: 0;
+}
+.project-item {
+    position: relative;
+    z-index: 1;
+}
+.cont-bg2{
+    background-color: rgba(71, 140, 244, 0.5);
+    padding: 275px;
+    font-size: 25px;
+
+}
+
+/* FOOTER */
+footer{
+    background: #1c3c5d;
+
+}
+.socials {
+    display: flex;
+    gap: 5rem; /* Adjust as needed */
+    padding-right: 15rem;
+    margin: 0;
+}
+.socials a{
+    color: black;
+    text-decoration: none;
+}
+.versiculo{
+    font-family: 'Cinzel', 'Playfair Display', 'Georgia', serif;
+    font-size: 45px;
+    color: #2c3e50;
+
+}
+
+/* CONTACT 
+ ----------------------------------- */
+ body.contact {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+

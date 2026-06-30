@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body class="contact">
+    <div class="header-background">
+        <header>
+            <img srcset="images/ipul600.png,
+            images/ipul1200.png 2x" 
+            src="images/ipul600.png" 
+            alt="IPUL Logo"
+            class="ipul-logo">
+            <nav>
+                <div class="text-align">
+                    <ul class="socials">
+                        <li><a href = "index.html">Home</a></li>
+                        <li><a href= "blog.html">Blog</a></li>
+                        <li><a href = "contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </header> 
+        </div>
+
+    <form action ="submit.html" method="get" class = "align">
+            <fieldset>
+                <legend class="text-align">Create an Account</legend>
+                <div>
+                    <label for ="email" >Email </label>
+                    <input required placeholder="emai@example.com"   
+                    pattern="[a-zA-Z0-9]+@[a-zA-Z]+\.[a-zA-Z]+" 
+                    type="email" id = "email" name = "email"
+                    >
+                </div>
+                <div>
+                    <label for ="password" >Password </label>
+                    <input required placeholder="Required 8 Characters" type = "password" id = "password" name = "password"
+                    minlength="8"><br>
+                </div>
+                <button type ="submit">Create Account</button>
+            </fieldset>
+        <fieldset>
+            <legend class="text-align">More Information</legend>
+            <div>
+                <input type = "checkbox" id ="newsletter" 
+                name = "newsletter" value = "subscribe">
+                <label for = "newsletter"> I would like a phone call or home visit from a pastor.</label>
+            </div>
+            <div>
+                <input type = "checkbox" id ="need" 
+                name = "newsletter" value = "need">
+                <label for = "need"> I need a church</label>
+            </div>
+            <div>
+                <input type = "checkbox" id ="bible" 
+                name = "newsletter" value = "bible">
+                <label for = "bible"> I need a Bible Study</label>
+            </div>
+
+        </fieldset>
+        <fieldset>
+            <legend class="text-align">Help</legend>
+            <div>
+                <input type="radio" id ="save" value = "save" name ="salvation">
+                <label for ="save">Saved</label>
+
+                <input type="radio" id ="unsave" value = "unsave" name ="salvation">
+                <label for ="unsave">Not Saved/label</label>
+
+                <input type="radio" id ="unsure" value = "unsure" name ="salvation">
+                <label for ="unsure">I do not know</label>
+            </div>
+        </fieldset>
+    </form>
+    <section class ="align">
+        <h2 class="text-align">Leave us a review!</h2>
+        <p>What do you think we can improve more on?</p>
+        <textarea name = "message" cols = "50" rows="4"></textarea>
+        <button type ="submit">Sumit Review</button>
+    </section>
+    <footer>
+        <p>IPUL &copy; 2025</p>
+        <ul class = "socials">
+            <li>
+                <a href="https://www.youtube.com/c/ipulusa" target="_blank">
+                    <img src="images/youtube.png" alt="YouTube de la IPUL" class="icons">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.instagram.com/ipulusa/" target="_blank">
+                    <img src="images/instagram.png" alt="Instagram de la IPUL" class="icons">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.facebook.com/ipulusa" target="_blank">
+                    <img src="images/facebook.png" alt="Facebook de la IPUL" class="icons">
+                </a>
+            </li>
+            <li>
+                <a href="https://open.spotify.com/artist/3L35BHEf7N9JAg5MYJpoYv" target="_blank">
+                    <img src="images/spotify.png" alt="Spotify de la IPUL" class="icons">
+                </a>
+            </li>
+        </ul>
+    </footer>
+</body>
+</html>
