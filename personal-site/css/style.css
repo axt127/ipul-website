@@ -29,21 +29,18 @@ html {
   *, *:before, *:after {
     box-sizing: inherit;
   }
-.text-align{
-    text-align: center;
+html, body {
+    min-height: 100%;
 }
-html,body{
-    height: 100%;
-}
-header {
-    background-color: rgba(183, 183, 183, 0.8); /* semi-transparent instead of solid */
+.page-header{
+    background-color: rgba(255, 255, 255, 0.6); /* semi-transparent instead of solid */
     padding: 30px 0;
     display: flex;
     align-items: center;
     
     position: sticky;
     top: 0;
-    z-index: 100; /* add this */
+    z-index: 200; /* add this */
     -webkit-backdrop-filter: blur(10px); /* prefix FIRST */
     backdrop-filter: blur(10px);          /* standard LAST */
 
@@ -64,7 +61,7 @@ nav {
 }
 
 body{
-    background-color: rgb(183, 183, 183);
+    background-color: rgb(255, 255, 255);
     margin: 0;
 }
 
@@ -74,6 +71,9 @@ a:hover{
 }
 
 .icons {
+    width: 32px;
+}
+.icons-facebook {
     width: 32px;
 }
 .socials li {
@@ -92,37 +92,43 @@ a:hover{
 
 
 
-/* BLOG 
+/* About 
  ----------------------------------- */
- body.blog {
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-}
 /*  This will help not have the containers floated ( images on another conatainer  */
 .project-item {
-    display: flow-root;
-    text-align: center;
-    gap: 60px;
-    flex-direction: column;
-}
-
-.project-item img {
-    width: 300px;
-    flex-shrink: 0;
-    margin-right:20px;
-    float: left;
+    color: white;
 }
 .verse-video {
     display: flex;
     justify-content: center;
     gap: 60px;
 }
-.body-text{
-    font-size: 30px;
+.body-text1{
+    font-size: 120px;
+    text-align: center;
+    color: white;
+
 }
 
-body.blog footer {
+
+.body-text2{
+    font-size: 40px;
+    text-align: center;
+    color: rgb(174, 185, 236);
+
+}
+.body-text3{
+    font-size: 120px;
+    text-align: center;
+    color: white;
+    margin-right: 190px;
+
+}
+.body-text4{
+    left: 30px;   /* positive = right, increase for more */
+    font-size: 25px;
+}
+body.about footer {
     margin-top: auto;
 }
 
@@ -158,34 +164,74 @@ body.blog footer {
     z-index: 1;
 }
 .cont-bg2{
-    background-color: rgba(71, 140, 244, 0.5);
+    background-color: #012140;
     padding: 275px;
     font-size: 25px;
 
 }
+.article1{
+    background-color: #012140;
+    padding: 175px;
 
+}
+.article2{
+    background-color: #216db3;
+    padding: 100px;
+}
+
+.theList {
+    position: relative;
+    left: 30px;   /* positive = right, increase for more */
+    font-size: 25px;
+}
+.img1{
+    height: 800px;
+    float: left;
+    margin-right: 100px;
+    margin-left: 120px; /* nudge it left, adjust as needed */
+}
+.article2::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+.article2 img{
+    float: left;
+}
+.ipul-2025{
+    margin:0;
+}
 /* FOOTER */
-footer{
+footer {
     background: #1c3c5d;
-
+    padding: 20px 0;
 }
 .socials {
     display: flex;
-    gap: 5rem; /* Adjust as needed */
-    padding-right: 15rem;
+    gap: 30px; /* Adjust as needed */
     margin: 0;
+}
+.facebook {
+    width: 32px;
+    margin-right: -5px;/* Adjust as needed */
+    margin-left: -5px;/* Adjust as needed */
+
 }
 .socials a{
     color: black;
     text-decoration: none;
 }
 .versiculo{
-    font-family: 'Cinzel', 'Playfair Display', 'Georgia', serif;
+    font-family: "Caveat", cursive;    
     font-size: 45px;
-    color: #2c3e50;
+    color: #ffffff;
 
 }
+#about-ipul{
+    text-align: center;
+    font-size: 120px;
 
+}
 /* CONTACT 
  ----------------------------------- */
  body.contact {
@@ -193,6 +239,139 @@ footer{
     flex-direction: column;
     min-height: 100vh;
 }
+.field{
+    background-color: #6b97c3;
+    padding: 50px;
 
+}
+.align-contact{
+    margin: 0 auto;
+    width: 100%;
+    flex: 1;
+    background-color: #4b8ac6;
+}
 
+.section-contact {
+    background-color: #012140;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+}
+fieldset {
+    border: none;
+}
 
+.text-align{
+    color: white;
+    font-size: 45px;
+}
+.p-contact{
+    text-align: center;
+    color: white;
+    font-size: 35px;
+
+}
+.button-contact {
+    /* Your Exact Measurements Kept */
+    width: 180px;
+    height: 50px;
+    border-radius: 8px; 
+  
+    /* Perfect Text Alignment for Fixed Heights */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    /* Premium Look & Typography */
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: -0.2px;
+    background-color: #ffffff; /* Modern Royal Blue */
+    color: #000000;
+    border: none;
+    cursor: pointer;
+    
+    /* Smooth Animation Setup */
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 4px 6px -1px rgba(88, 130, 221, 0.15);
+  }
+  
+
+.text-contact {
+    width: 65%;
+    height: 200px;
+    font-size: 25px;
+    font-family: "Roboto", sans-serif;
+}
+.user-info-input{
+    width: 25%;
+    height: 40px;
+    border-radius: 8px; 
+
+}
+.fieldset-contact{
+    padding: 50px;
+    margin-top: 4em;
+}
+.fieldset-contact2{
+    padding: 50px;
+}
+.fieldset-contact3{
+    padding: 50px;
+}
+.options{
+    display: flex;
+    gap: 1em;
+    font-size:35px;
+    color: white;
+}
+.user-input{
+    font-size: 30px;
+}
+.user-info-input[type="email"] {
+    font-size: 24px; /* Increase this number to make the dots larger */
+}
+.user-info-input[type="password"] {
+    font-size: 24px; /* Increase this number to make the dots larger */
+}
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    width: 25%;
+}
+
+.user-info-input-name {
+    font-size: 24px;
+    border-radius: 8px; 
+
+}
+.button-info {
+    /* Your Exact Measurements Kept */
+    margin: 35px;
+    width: 180px;
+    height: 50px;
+    border-radius: 8px; 
+  
+    /* Perfect Text Alignment for Fixed Heights */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    /* Premium Look & Typography */
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: -0.2px;
+    background-color: #ffffff; /* Modern Royal Blue */
+    color: #000000;
+    border: none;
+    cursor: pointer;
+    
+    /* Smooth Animation Setup */
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 4px 6px -1px rgba(88, 130, 221, 0.15);
+  }
+  

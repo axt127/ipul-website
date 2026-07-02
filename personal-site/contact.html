@@ -8,80 +8,109 @@
 
 </head>
 <body class="contact">
-    <div class="header-background">
-        <header>
-            <img srcset="images/ipul600.png,
-            images/ipul1200.png 2x" 
-            src="images/ipul600.png" 
-            alt="IPUL Logo"
-            class="ipul-logo">
-            <nav>
-                <div class="text-align">
-                    <ul class="socials">
-                        <li><a href = "index.html">Home</a></li>
-                        <li><a href= "blog.html">Blog</a></li>
-                        <li><a href = "contact.html">Contact</a></li>
-                    </ul>
-                </div>
-            </nav>
-        </header> 
-        </div>
-
-    <form action ="submit.html" method="get" class = "align">
-            <fieldset>
-                <legend class="text-align">Create an Account</legend>
-                <div>
-                    <label for ="email" >Email </label>
+    
+    <header class="page-header">
+        <img srcset="images/ipul600.png,
+        images/ipul1200.png 2x" 
+        src="images/ipul600.png" 
+        alt="IPUL Logo"
+        class="ipul-logo">
+        <nav>
+            <div class = "text-align">
+                <ul class="socials">
+                    <li><a href = "index.html">Home</a></li>
+                    <li><a href="blog.html">About</a></li>
+                    <li><a href = "contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <form action ="submit.html" method="get" class = "align-contact">
+            <fieldset class="fieldset-contact">
+                <legend class="text-align">Have an Account?</legend>
+                <div class="email">
+                    <label for ="email" class = "user-input">Email: </label></label><br>
                     <input required placeholder="emai@example.com"   
                     pattern="[a-zA-Z0-9]+@[a-zA-Z]+\.[a-zA-Z]+" 
                     type="email" id = "email" name = "email"
+                    class ="user-info-input"
                     >
                 </div>
-                <div>
-                    <label for ="password" >Password </label>
+                <div class = "password">
+                    <label for ="password" class ="user-input">Password: </label></label><br>
                     <input required placeholder="Required 8 Characters" type = "password" id = "password" name = "password"
-                    minlength="8"><br>
+                    minlength="8"
+                    class ="user-info-input"
+                    ><br>
                 </div>
-                <button type ="submit">Create Account</button>
+                <br>
+                <button type ="submit" class="button-contact">Log In</Inp></button>
             </fieldset>
-        <fieldset>
+        <fieldset class="fieldset-contact2">
             <legend class="text-align">More Information</legend>
+            <div class="input-group">
+                <label for="first-name" class="user-input">First Name:</label>
+                <input 
+                    type="text" 
+                    id="first-name" 
+                    name="firstname" 
+                    autocomplete="given-name" 
+                    required
+                    class="user-info-input-name"
+                >
+            </div>
+            
+            <div class="input-group">
+                <label for="last-name" class="user-input">Last Name:</label>
+                <input 
+                    type="text" 
+                    id="last-name" 
+                    name="lastname" 
+                    autocomplete="family-name" 
+                    required
+                    class="user-info-input-name"
+                >
+            </div>
             <div>
                 <input type = "checkbox" id ="newsletter" 
                 name = "newsletter" value = "subscribe">
-                <label for = "newsletter"> I would like a phone call or home visit from a pastor.</label>
+                <label for = "newsletter" class="user-input"> I would like a phone call or home visit from a pastor.</label>
+            </div>
+            <div>
             </div>
             <div>
                 <input type = "checkbox" id ="need" 
                 name = "newsletter" value = "need">
-                <label for = "need"> I need a church</label>
+                <label for = "need" class="user-input"> I need a church</label>
             </div>
             <div>
                 <input type = "checkbox" id ="bible" 
                 name = "newsletter" value = "bible">
-                <label for = "bible"> I need a Bible Study</label>
+                <label for = "bible" class="user-input"> I need a Bible Study</label>
             </div>
 
         </fieldset>
-        <fieldset>
+        <fieldset class="fieldset-contact3">
             <legend class="text-align">Help</legend>
-            <div>
+            <div class ="options">
                 <input type="radio" id ="save" value = "save" name ="salvation">
                 <label for ="save">Saved</label>
 
                 <input type="radio" id ="unsave" value = "unsave" name ="salvation">
-                <label for ="unsave">Not Saved/label</label>
+                <label for ="unsave">Not Saved</label>
 
                 <input type="radio" id ="unsure" value = "unsure" name ="salvation">
                 <label for ="unsure">I do not know</label>
             </div>
         </fieldset>
+        <button type ="submit" class="button-info">Submit Information</button>
+
     </form>
-    <section class ="align">
+    <section class="section-contact">
         <h2 class="text-align">Leave us a review!</h2>
-        <p>What do you think we can improve more on?</p>
-        <textarea name = "message" cols = "50" rows="4"></textarea>
-        <button type ="submit">Sumit Review</button>
+        <p class="p-contact">What do you think we can improve more on?</p>
+        <textarea name = "message" cols = "50" rows="4" class="text-contact"></textarea>
+        <button type ="submit" class="button-contact">Submit Review</button>
     </section>
     <footer>
         <p>IPUL &copy; 2025</p>
