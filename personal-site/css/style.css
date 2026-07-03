@@ -72,6 +72,12 @@ a:hover{
 
 .icons {
     width: 32px;
+    background-color: rgb(45, 132, 199);
+    border-radius: 50%; /* Creates the circle */
+    height: 60px;
+    width: 60px;
+    padding: 5px;     
+
 }
 .icons-facebook {
     width: 32px;
@@ -205,17 +211,20 @@ body.about footer {
 footer {
     background: #1c3c5d;
     padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 2em;
 }
 .socials {
     display: flex;
-    gap: 30px; /* Adjust as needed */
+    gap: 30px; 
     margin: 0;
+    padding-top: 15px;
 }
 .facebook {
     width: 32px;
     margin-right: -5px;/* Adjust as needed */
     margin-left: -5px;/* Adjust as needed */
-
 }
 .socials a{
     color: black;
@@ -375,3 +384,7 @@ fieldset {
     box-shadow: 0 4px 6px -1px rgba(88, 130, 221, 0.15);
   }
   
+.p-paragraph{
+    font-size: 20px;
+    color:whitesmoke;
+}
